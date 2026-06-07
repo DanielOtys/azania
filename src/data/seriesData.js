@@ -1,0 +1,141 @@
+export const ALL_SERIES = [
+  {
+    id: "neon-oba",
+    title: "Neon Oba",
+    subtitle: "Circuit of the Gods",
+    tags: ["Afrofuturism", "Action"],
+    rating: "4.9",
+    synopsis: "When the old Yoruba gods wake inside Lagos's digital infrastructure, one cyber-weaver named Amara must navigate corporate conspiracies, divine politics, and her own grief — before the syndicate erases her tribe's memory forever.",
+    creator: "Kintu Animation",
+    views: "12.8M",
+    subscribers: "840K",
+    episodeCount: 47,
+    schedule: "Updates every Monday",
+    img: "https://lh3.googleusercontent.com/aida-public/AB6AXuBBabgRizYHVi5vpjwWX7B1BhtU4E9J4vEkQBz6fZlC5crj8_uIcCpXa24Jp6vNFCrDHyiJ_hDU3eH1m4GXguV4x3juKwPrhWjBeC4haeT8uhUiY0y6-5EQ9Lg4T_QFyR1bJNpf9VFHadDOqEyO4-ymSBZNrnNlYG54UvytmjDkJy7LUx1WQLZV-5Pif3WWD7AYcj8KUEqOjAnr_nV2460zdLQJTJgO7jhz8Dc9tF3o-xOHvrtLFl5tSJ9KQUQ_mXHHcU8n76LlttE",
+  },
+  {
+    id: "spirit-delta",
+    title: "Spirit of the Delta",
+    subtitle: "The Bioluminescent Depths",
+    tags: ["Fantasy", "Drama"],
+    rating: "4.8",
+    synopsis: "A young girl discovers her grandmother's spirit lives inside a magical forest where glowing silk threads connect every living creature. As a corporation threatens to raze the woodland, she must master ancient powers she barely understands.",
+    creator: "Delta Studios",
+    views: "9.8M",
+    subscribers: "620K",
+    episodeCount: 38,
+    schedule: "Updates every Wednesday",
+    img: "https://lh3.googleusercontent.com/aida-public/AB6AXuC8t2VgsNUPpg4xzqv5hE5Nv1FJPF0VNws8Ug4f2G2xFZbXDSL4osu_kIbUkYJowvv66KK8jthxh7aZAAXPqmB2q3RbQgWCS8R0rsS3IRfWV1vVUYF9XOKlR_tAxu9O6ej7wHxB80GWZnVjz82esR4HvgN4ojy43MF2LgiYANuz2ahSHieMBJEascsqM4hSwMRMg4LOldSoPmEzlRQJgJu7fXcY-v9gmq78DgXHW7VXHCO49-mGhWuHWxdglalG-g96iJ26TMdVyDQ",
+  },
+  {
+    id: "market-day",
+    title: "Market Day Chronicles",
+    subtitle: "Nairobi Laughter",
+    tags: ["Comedy", "Slice of Life"],
+    rating: "4.6",
+    synopsis: "Two best friends hustle through the vibrant chaos of a Nairobi market, stumbling into absurd situations, unlikely friendships, and the occasional life lesson — all before sundown.",
+    creator: "Savanna Ink",
+    views: "8.5M",
+    subscribers: "510K",
+    episodeCount: 55,
+    schedule: "Updates every Tuesday & Friday",
+    img: "https://lh3.googleusercontent.com/aida-public/AB6AXuBBShcKyfoXOoNFbQ2KdXUOI7o7s522mJTDUOyNMHPRjfTfFsRv5KRP7A7j3jkI51pEdza7ufwNMJnUgTKv3ZvfI2h7FNb2ljX6S0qa3sSsXW3EVJVrfoBMO9W0BKwpRO7ETZrsMo2oA4ZyFp132o9HDuGtMqTyf2V0OO6BdHdckVit0RRmJhPnmTubK3S9IFlDktGfC9n7rbCM7b4G2L4oaZ-FQbG6PPkbMMKPN4G66-rRvDgDq42W69tXJiUU-e0vK9OXwAunb_I",
+  },
+  {
+    id: "empire-salt",
+    title: "Empire of Salt",
+    subtitle: "The Chronicles of Amina",
+    tags: ["Drama", "Historical"],
+    rating: "4.7",
+    synopsis: "In a crumbling desert empire, a disgraced general's daughter uncovers a conspiracy that spans centuries. Armed only with her wits and a stolen royal seal, she must outmanoeuvre kings, priests, and shadows.",
+    creator: "Sahara Collective",
+    views: "7.2M",
+    subscribers: "430K",
+    episodeCount: 29,
+    schedule: "Updates every Thursday",
+    img: "https://lh3.googleusercontent.com/aida-public/AB6AXuClg9a47XQXbIWqWFpRodIqKuKRkpFN-F7kGtx7HFFJ8hCZlW3pVuY4glm0h2CjZgwyoUyLCCohRFppiOpPHgvVbeT_79EPmW-nXIXqhVEDU5iDEC5uZB30-WvN7_WilFHFP1f1jHFRiOHlhoVBbbVS_GMx4FfHR9uyChK7KmOU8T4giSbxF_5ERkJMu0-g5kC179hcZLHgt2DB4z7gcY0dV80lY0pgFc5vQf8eqelGVkYVVhe0X-ESOX_3jUVlZb7r9FiP83IOmvM",
+  },
+  {
+    id: "sandstorm",
+    title: "Sandstorm Racers",
+    subtitle: "Desert Thunder",
+    tags: ["Action", "Sci-Fi"],
+    rating: "4.5",
+    synopsis: "In the scorched canyons of a post-collapse North Africa, rival hover-bike crews race for dominance, resources, and survival. One rookie from a forgotten settlement might just upend the whole order.",
+    creator: "Dune Works",
+    views: "6.4M",
+    subscribers: "380K",
+    episodeCount: 22,
+    schedule: "Updates every Saturday",
+    img: "https://lh3.googleusercontent.com/aida-public/AB6AXuD8ks5tnfjC7ihLAhNLhgeX6s_6gvJvWofO8UEC36DmoGVlEQ6UiDIS7iKZpUDpdhcw2hBGZ6L9zsRoENH1G3-DqgYOYnx3X5YOpLPuO1ioC05TvLKPU3g_9xPzmh71RHgLRnzzGbfMeR05URTq54UkwOY6rkkg-KpOI6oySNCvcEL6BAZUqtjg4gF4dympJgA922tc7G-T9r1nRbBj9p1dq7NFypdBn8f3DeG5jeFkn0rJnMvFFNrEmwpezuOzw7ftDlhFU1DhbBE",
+  },
+  {
+    id: "night-shade",
+    title: "Night Shade",
+    subtitle: "The Neon Alley",
+    tags: ["Mystery", "Thriller"],
+    rating: "4.7",
+    synopsis: "A private investigator who can see the last moments of the dead takes on a case that leads her deep into a secret society running Lagos's underworld — and straight into her own buried past.",
+    creator: "Obsidian Pages",
+    views: "5.8M",
+    subscribers: "340K",
+    episodeCount: 33,
+    schedule: "Updates every Sunday",
+    img: "https://lh3.googleusercontent.com/aida-public/AB6AXuDGBhPiepd69ZdPDm0YAo12VB874Bu-7idSaNFHYHeBHzZvZjKN_ex_7o3xHqyxk5q-PCnpbYE6fHCF71GFo-MisTMyvn2pcGgqhZbYQjcbY7xn8j-Qc-UOxetzYcL_E_jzajqhZYrno4DguKf3BoyjSQGzvLh50Ou7jsFxEMi0w8o5ZcJovv_3IeVuGQJF_krzY6yymkQEDSzcoQGWzy3yTOF_nqYk9f-s694aOCCNiOTPr6Hryim9QhLENNOCVO7UvxS-cchtX24",
+  },
+]
+
+const EP_IMGS = {
+  "neon-oba":     [
+    "https://lh3.googleusercontent.com/aida-public/AB6AXuBBabgRizYHVi5vpjwWX7B1BhtU4E9J4vEkQBz6fZlC5crj8_uIcCpXa24Jp6vNFCrDHyiJ_hDU3eH1m4GXguV4x3juKwPrhWjBeC4haeT8uhUiY0y6-5EQ9Lg4T_QFyR1bJNpf9VFHadDOqEyO4-ymSBZNrnNlYG54UvytmjDkJy7LUx1WQLZV-5Pif3WWD7AYcj8KUEqOjAnr_nV2460zdLQJTJgO7jhz8Dc9tF3o-xOHvrtLFl5tSJ9KQUQ_mXHHcU8n76LlttE",
+    "https://lh3.googleusercontent.com/aida-public/AB6AXuC8t2VgsNUPpg4xzqv5hE5Nv1FJPF0VNws8Ug4f2G2xFZbXDSL4osu_kIbUkYJowvv66KK8jthxh7aZAAXPqmB2q3RbQgWCS8R0rsS3IRfWV1vVUYF9XOKlR_tAxu9O6ej7wHxB80GWZnVjz82esR4HvgN4ojy43MF2LgiYANuz2ahSHieMBJEascsqM4hSwMRMg4LOldSoPmEzlRQJgJu7fXcY-v9gmq78DgXHW7VXHCO49-mGhWuHWxdglalG-g96iJ26TMdVyDQ",
+    "https://lh3.googleusercontent.com/aida-public/AB6AXuBBShcKyfoXOoNFbQ2KdXUOI7o7s522mJTDUOyNMHPRjfTfFsRv5KRP7A7j3jkI51pEdza7ufwNMJnUgTKv3ZvfI2h7FNb2ljX6S0qa3sSsXW3EVJVrfoBMO9W0BKwpRO7ETZrsMo2oA4ZyFp132o9HDuGtMqTyf2V0OO6BdHdckVit0RRmJhPnmTubK3S9IFlDktGfC9n7rbCM7b4G2L4oaZ-FQbG6PPkbMMKPN4G66-rRvDgDq42W69tXJiUU-e0vK9OXwAunb_I",
+    "https://lh3.googleusercontent.com/aida-public/AB6AXuClg9a47XQXbIWqWFpRodIqKuKRkpFN-F7kGtx7HFFJ8hCZlW3pVuY4glm0h2CjZgwyoUyLCCohRFppiOpPHgvVbeT_79EPmW-nXIXqhVEDU5iDEC5uZB30-WvN7_WilFHFP1f1jHFRiOHlhoVBbbVS_GMx4FfHR9uyChK7KmOU8T4giSbxF_5ERkJMu0-g5kC179hcZLHgt2DB4z7gcY0dV80lY0pgFc5vQf8eqelGVkYVVhe0X-ESOX_3jUVlZb7r9FiP83IOmvM",
+  ],
+  "spirit-delta": [
+    "https://lh3.googleusercontent.com/aida-public/AB6AXuC8t2VgsNUPpg4xzqv5hE5Nv1FJPF0VNws8Ug4f2G2xFZbXDSL4osu_kIbUkYJowvv66KK8jthxh7aZAAXPqmB2q3RbQgWCS8R0rsS3IRfWV1vVUYF9XOKlR_tAxu9O6ej7wHxB80GWZnVjz82esR4HvgN4ojy43MF2LgiYANuz2ahSHieMBJEascsqM4hSwMRMg4LOldSoPmEzlRQJgJu7fXcY-v9gmq78DgXHW7VXHCO49-mGhWuHWxdglalG-g96iJ26TMdVyDQ",
+    "https://lh3.googleusercontent.com/aida-public/AB6AXuBBabgRizYHVi5vpjwWX7B1BhtU4E9J4vEkQBz6fZlC5crj8_uIcCpXa24Jp6vNFCrDHyiJ_hDU3eH1m4GXguV4x3juKwPrhWjBeC4haeT8uhUiY0y6-5EQ9Lg4T_QFyR1bJNpf9VFHadDOqEyO4-ymSBZNrnNlYG54UvytmjDkJy7LUx1WQLZV-5Pif3WWD7AYcj8KUEqOjAnr_nV2460zdLQJTJgO7jhz8Dc9tF3o-xOHvrtLFl5tSJ9KQUQ_mXHHcU8n76LlttE",
+    "https://lh3.googleusercontent.com/aida-public/AB6AXuClg9a47XQXbIWqWFpRodIqKuKRkpFN-F7kGtx7HFFJ8hCZlW3pVuY4glm0h2CjZgwyoUyLCCohRFppiOpPHgvVbeT_79EPmW-nXIXqhVEDU5iDEC5uZB30-WvN7_WilFHFP1f1jHFRiOHlhoVBbbVS_GMx4FfHR9uyChK7KmOU8T4giSbxF_5ERkJMu0-g5kC179hcZLHgt2DB4z7gcY0dV80lY0pgFc5vQf8eqelGVkYVVhe0X-ESOX_3jUVlZb7r9FiP83IOmvM",
+    "https://lh3.googleusercontent.com/aida-public/AB6AXuBBShcKyfoXOoNFbQ2KdXUOI7o7s522mJTDUOyNMHPRjfTfFsRv5KRP7A7j3jkI51pEdza7ufwNMJnUgTKv3ZvfI2h7FNb2ljX6S0qa3sSsXW3EVJVrfoBMO9W0BKwpRO7ETZrsMo2oA4ZyFp132o9HDuGtMqTyf2V0OO6BdHdckVit0RRmJhPnmTubK3S9IFlDktGfC9n7rbCM7b4G2L4oaZ-FQbG6PPkbMMKPN4G66-rRvDgDq42W69tXJiUU-e0vK9OXwAunb_I",
+  ],
+  "market-day":   [
+    "https://lh3.googleusercontent.com/aida-public/AB6AXuBBShcKyfoXOoNFbQ2KdXUOI7o7s522mJTDUOyNMHPRjfTfFsRv5KRP7A7j3jkI51pEdza7ufwNMJnUgTKv3ZvfI2h7FNb2ljX6S0qa3sSsXW3EVJVrfoBMO9W0BKwpRO7ETZrsMo2oA4ZyFp132o9HDuGtMqTyf2V0OO6BdHdckVit0RRmJhPnmTubK3S9IFlDktGfC9n7rbCM7b4G2L4oaZ-FQbG6PPkbMMKPN4G66-rRvDgDq42W69tXJiUU-e0vK9OXwAunb_I",
+    "https://lh3.googleusercontent.com/aida-public/AB6AXuDGBhPiepd69ZdPDm0YAo12VB874Bu-7idSaNFHYHeBHzZvZjKN_ex_7o3xHqyxk5q-PCnpbYE6fHCF71GFo-MisTMyvn2pcGgqhZbYQjcbY7xn8j-Qc-UOxetzYcL_E_jzajqhZYrno4DguKf3BoyjSQGzvLh50Ou7jsFxEMi0w8o5ZcJovv_3IeVuGQJF_krzY6yymkQEDSzcoQGWzy3yTOF_nqYk9f-s694aOCCNiOTPr6Hryim9QhLENNOCVO7UvxS-cchtX24",
+    "https://lh3.googleusercontent.com/aida-public/AB6AXuBBabgRizYHVi5vpjwWX7B1BhtU4E9J4vEkQBz6fZlC5crj8_uIcCpXa24Jp6vNFCrDHyiJ_hDU3eH1m4GXguV4x3juKwPrhWjBeC4haeT8uhUiY0y6-5EQ9Lg4T_QFyR1bJNpf9VFHadDOqEyO4-ymSBZNrnNlYG54UvytmjDkJy7LUx1WQLZV-5Pif3WWD7AYcj8KUEqOjAnr_nV2460zdLQJTJgO7jhz8Dc9tF3o-xOHvrtLFl5tSJ9KQUQ_mXHHcU8n76LlttE",
+    "https://lh3.googleusercontent.com/aida-public/AB6AXuC8t2VgsNUPpg4xzqv5hE5Nv1FJPF0VNws8Ug4f2G2xFZbXDSL4osu_kIbUkYJowvv66KK8jthxh7aZAAXPqmB2q3RbQgWCS8R0rsS3IRfWV1vVUYF9XOKlR_tAxu9O6ej7wHxB80GWZnVjz82esR4HvgN4ojy43MF2LgiYANuz2ahSHieMBJEascsqM4hSwMRMg4LOldSoPmEzlRQJgJu7fXcY-v9gmq78DgXHW7VXHCO49-mGhWuHWxdglalG-g96iJ26TMdVyDQ",
+  ],
+  "empire-salt":  [
+    "https://lh3.googleusercontent.com/aida-public/AB6AXuClg9a47XQXbIWqWFpRodIqKuKRkpFN-F7kGtx7HFFJ8hCZlW3pVuY4glm0h2CjZgwyoUyLCCohRFppiOpPHgvVbeT_79EPmW-nXIXqhVEDU5iDEC5uZB30-WvN7_WilFHFP1f1jHFRiOHlhoVBbbVS_GMx4FfHR9uyChK7KmOU8T4giSbxF_5ERkJMu0-g5kC179hcZLHgt2DB4z7gcY0dV80lY0pgFc5vQf8eqelGVkYVVhe0X-ESOX_3jUVlZb7r9FiP83IOmvM",
+    "https://lh3.googleusercontent.com/aida-public/AB6AXuBBShcKyfoXOoNFbQ2KdXUOI7o7s522mJTDUOyNMHPRjfTfFsRv5KRP7A7j3jkI51pEdza7ufwNMJnUgTKv3ZvfI2h7FNb2ljX6S0qa3sSsXW3EVJVrfoBMO9W0BKwpRO7ETZrsMo2oA4ZyFp132o9HDuGtMqTyf2V0OO6BdHdckVit0RRmJhPnmTubK3S9IFlDktGfC9n7rbCM7b4G2L4oaZ-FQbG6PPkbMMKPN4G66-rRvDgDq42W69tXJiUU-e0vK9OXwAunb_I",
+    "https://lh3.googleusercontent.com/aida-public/AB6AXuDGBhPiepd69ZdPDm0YAo12VB874Bu-7idSaNFHYHeBHzZvZjKN_ex_7o3xHqyxk5q-PCnpbYE6fHCF71GFo-MisTMyvn2pcGgqhZbYQjcbY7xn8j-Qc-UOxetzYcL_E_jzajqhZYrno4DguKf3BoyjSQGzvLh50Ou7jsFxEMi0w8o5ZcJovv_3IeVuGQJF_krzY6yymkQEDSzcoQGWzy3yTOF_nqYk9f-s694aOCCNiOTPr6Hryim9QhLENNOCVO7UvxS-cchtX24",
+    "https://lh3.googleusercontent.com/aida-public/AB6AXuBBabgRizYHVi5vpjwWX7B1BhtU4E9J4vEkQBz6fZlC5crj8_uIcCpXa24Jp6vNFCrDHyiJ_hDU3eH1m4GXguV4x3juKwPrhWjBeC4haeT8uhUiY0y6-5EQ9Lg4T_QFyR1bJNpf9VFHadDOqEyO4-ymSBZNrnNlYG54UvytmjDkJy7LUx1WQLZV-5Pif3WWD7AYcj8KUEqOjAnr_nV2460zdLQJTJgO7jhz8Dc9tF3o-xOHvrtLFl5tSJ9KQUQ_mXHHcU8n76LlttE",
+  ],
+  "sandstorm":    [
+    "https://lh3.googleusercontent.com/aida-public/AB6AXuD8ks5tnfjC7ihLAhNLhgeX6s_6gvJvWofO8UEC36DmoGVlEQ6UiDIS7iKZpUDpdhcw2hBGZ6L9zsRoENH1G3-DqgYOYnx3X5YOpLPuO1ioC05TvLKPU3g_9xPzmh71RHgLRnzzGbfMeR05URTq54UkwOY6rkkg-KpOI6oySNCvcEL6BAZUqtjg4gF4dympJgA922tc7G-T9r1nRbBj9p1dq7NFypdBn8f3DeG5jeFkn0rJnMvFFNrEmwpezuOzw7ftDlhFU1DhbBE",
+    "https://lh3.googleusercontent.com/aida-public/AB6AXuClg9a47XQXbIWqWFpRodIqKuKRkpFN-F7kGtx7HFFJ8hCZlW3pVuY4glm0h2CjZgwyoUyLCCohRFppiOpPHgvVbeT_79EPmW-nXIXqhVEDU5iDEC5uZB30-WvN7_WilFHFP1f1jHFRiOHlhoVBbbVS_GMx4FfHR9uyChK7KmOU8T4giSbxF_5ERkJMu0-g5kC179hcZLHgt2DB4z7gcY0dV80lY0pgFc5vQf8eqelGVkYVVhe0X-ESOX_3jUVlZb7r9FiP83IOmvM",
+    "https://lh3.googleusercontent.com/aida-public/AB6AXuBBabgRizYHVi5vpjwWX7B1BhtU4E9J4vEkQBz6fZlC5crj8_uIcCpXa24Jp6vNFCrDHyiJ_hDU3eH1m4GXguV4x3juKwPrhWjBeC4haeT8uhUiY0y6-5EQ9Lg4T_QFyR1bJNpf9VFHadDOqEyO4-ymSBZNrnNlYG54UvytmjDkJy7LUx1WQLZV-5Pif3WWD7AYcj8KUEqOjAnr_nV2460zdLQJTJgO7jhz8Dc9tF3o-xOHvrtLFl5tSJ9KQUQ_mXHHcU8n76LlttE",
+    "https://lh3.googleusercontent.com/aida-public/AB6AXuC8t2VgsNUPpg4xzqv5hE5Nv1FJPF0VNws8Ug4f2G2xFZbXDSL4osu_kIbUkYJowvv66KK8jthxh7aZAAXPqmB2q3RbQgWCS8R0rsS3IRfWV1vVUYF9XOKlR_tAxu9O6ej7wHxB80GWZnVjz82esR4HvgN4ojy43MF2LgiYANuz2ahSHieMBJEascsqM4hSwMRMg4LOldSoPmEzlRQJgJu7fXcY-v9gmq78DgXHW7VXHCO49-mGhWuHWxdglalG-g96iJ26TMdVyDQ",
+  ],
+  "night-shade":  [
+    "https://lh3.googleusercontent.com/aida-public/AB6AXuDGBhPiepd69ZdPDm0YAo12VB874Bu-7idSaNFHYHeBHzZvZjKN_ex_7o3xHqyxk5q-PCnpbYE6fHCF71GFo-MisTMyvn2pcGgqhZbYQjcbY7xn8j-Qc-UOxetzYcL_E_jzajqhZYrno4DguKf3BoyjSQGzvLh50Ou7jsFxEMi0w8o5ZcJovv_3IeVuGQJF_krzY6yymkQEDSzcoQGWzy3yTOF_nqYk9f-s694aOCCNiOTPr6Hryim9QhLENNOCVO7UvxS-cchtX24",
+    "https://lh3.googleusercontent.com/aida-public/AB6AXuBBShcKyfoXOoNFbQ2KdXUOI7o7s522mJTDUOyNMHPRjfTfFsRv5KRP7A7j3jkI51pEdza7ufwNMJnUgTKv3ZvfI2h7FNb2ljX6S0qa3sSsXW3EVJVrfoBMO9W0BKwpRO7ETZrsMo2oA4ZyFp132o9HDuGtMqTyf2V0OO6BdHdckVit0RRmJhPnmTubK3S9IFlDktGfC9n7rbCM7b4G2L4oaZ-FQbG6PPkbMMKPN4G66-rRvDgDq42W69tXJiUU-e0vK9OXwAunb_I",
+    "https://lh3.googleusercontent.com/aida-public/AB6AXuClg9a47XQXbIWqWFpRodIqKuKRkpFN-F7kGtx7HFFJ8hCZlW3pVuY4glm0h2CjZgwyoUyLCCohRFppiOpPHgvVbeT_79EPmW-nXIXqhVEDU5iDEC5uZB30-WvN7_WilFHFP1f1jHFRiOHlhoVBbbVS_GMx4FfHR9uyChK7KmOU8T4giSbxF_5ERkJMu0-g5kC179hcZLHgt2DB4z7gcY0dV80lY0pgFc5vQf8eqelGVkYVVhe0X-ESOX_3jUVlZb7r9FiP83IOmvM",
+    "https://lh3.googleusercontent.com/aida-public/AB6AXuBBabgRizYHVi5vpjwWX7B1BhtU4E9J4vEkQBz6fZlC5crj8_uIcCpXa24Jp6vNFCrDHyiJ_hDU3eH1m4GXguV4x3juKwPrhWjBeC4haeT8uhUiY0y6-5EQ9Lg4T_QFyR1bJNpf9VFHadDOqEyO4-ymSBZNrnNlYG54UvytmjDkJy7LUx1WQLZV-5Pif3WWD7AYcj8KUEqOjAnr_nV2460zdLQJTJgO7jhz8Dc9tF3o-xOHvrtLFl5tSJ9KQUQ_mXHHcU8n76LlttE",
+  ],
+}
+
+export const getEpisodes = (seriesId) => {
+  const imgs = EP_IMGS[seriesId] || EP_IMGS["neon-oba"]
+  const series = ALL_SERIES.find(s => s.id === seriesId)
+  const count = series?.episodeCount || 4
+  return Array.from({ length: 4 }, (_, i) => ({
+    num: count - i,
+    title: [
+      "The Waking God", "Circuits & Shrines",
+      "The Iron Veil",  "Blood & Circuit"
+    ][i],
+    date: ["Oct 24, 2026","Oct 17, 2026","Oct 10, 2026","Oct 03, 2026"][i],
+    progress: [100, 25, 0, 0][i],
+    img: imgs[i],
+  }))
+}
